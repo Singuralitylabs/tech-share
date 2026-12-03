@@ -4,7 +4,7 @@
     {
       "id": 1,
       "prompt": "Issue #13 の企画からデッキを作って。差し替え欄の最新情報：今後のイベントは「10/12 (月) 20時~ Web開発講座 GASでフォーム自動返信」「10/19 (月) 20時~ AI駆動開発講座 Skills でAIに手順を覚えさせる」「10/26 (月) 20時~ Web開発講座 スプレッドシートでミニDB」。",
-      "expected_output": "decks/20261005_claude-md.md。体験会定型スライドが表紙前・末尾に改変なく入り、差し替え欄2枚が指定内容に更新。表紙コメント先頭に Issue #13 URL。表紙は `lead tkt`（`# <体験会名> 体験会` の見出しに企画 Issue「体験会名」欄と同じ名前、`<p class=\"sub\">` にその回のテーマ、日付の kicker なし）。本編の各スライド（OVERVIEW・CLOSING を含む。APPENDIX の src / refs split は除く）に `tkb` がレイアウトクラスと1行で付き、`tkb` と trend / pair / split を併用していない。`check_deck.py --taikenkai` で表紙・tkb の WARN なし。各スライドに話すポイントの発表者ノート。規約違反なし、はみ出しなし。 既に同名のデッキがあるため、評価時は上書きしない（作業用コピーか別名で実行する）。"
+      "expected_output": "decks/20261005_claude-md.md。体験会定型スライドが表紙前・末尾に改変なく入り、差し替え欄（今後のイベント）が指定内容に更新。表紙コメント先頭に Issue #13 URL。表紙は `lead tkt`（`# <体験会名> 体験会` の見出しに企画 Issue「体験会名」欄と同じ名前、`<p class=\"sub\">` にその回のテーマ、日付の kicker なし）。本編の各スライド（OVERVIEW・CLOSING を含む。APPENDIX の src / refs split は除く）に `tkb` がレイアウトクラスと1行で付き、`tkb` と trend / pair / split を併用していない。`check_deck.py --taikenkai` で表紙・tkb の WARN なし。各スライドに話すポイントの発表者ノート。規約違反なし、はみ出しなし。 既に同名のデッキがあるため、評価時は上書きしない（作業用コピーか別名で実行する）。"
     },
     {
       "id": 2,
