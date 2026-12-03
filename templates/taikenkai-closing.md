@@ -199,18 +199,23 @@ URL（チャット貼り付け用）：https://study.future-tech-association.org
 
 ## もっと深く学びたい方へ
 
-Sinlab Study を運営する<br>**シンギュラリティ・ラボ**は、<br>仲間と講座・チーム開発・<br>交流ができるコミュニティです
+Sinlab Study を運営する**シンギュラリティ・ラボ**は、仲間と学べるコミュニティです
+
+- エンジニアへの直接相談
+- Slack で最新情報を共有
+- スキルアップ講座　など
 
 まずは無料の**フリー会員**から参加できます
 
 <p class="fig">
-<img src="../assets/taikenkai/qr-free-member.png" alt="フリー会員申込フォームQR" width="220">
-フリー会員申込フォーム
+<img src="../assets/taikenkai/qr-join.png" alt="シンラボ会員募集ページQR" width="220">
+会員募集ページ<br>（フリー会員・シンラボ会員）
 </p>
 
 <!--
-シンラボ本体は一言で添えるだけにする（詳しくは付録のスライドで、質問が出たときに見せる）。
-フリー会員申込フォーム：https://docs.google.com/forms/d/e/1FAIpQLSeW5Trd4st5TU_zMzKZeZbFE0t0B6YGxNpJ0veAnhCkhE94eA/viewform
+シンラボ本体の活動を3つだけ紹介する（詳しくは付録のスライドで、質問が出たときに見せる）。
+QR は会員募集ページ。フリー会員（無料）とシンラボ会員（有料）のどちらもここから申し込める。
+会員募集ページ（チャット貼り付け用）：https://sinlab.future-tech-association.org/join/
 -->
 
 ---
