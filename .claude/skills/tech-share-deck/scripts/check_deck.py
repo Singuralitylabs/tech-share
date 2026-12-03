@@ -37,7 +37,7 @@ KEYOP_RE = re.compile(r"\b(Shift|Ctrl|Cmd|Command|Alt|Option|Esc|Enter|Tab)\s*\+
 TKB_BROKEN = ("trend", "pair", "split", "refs", "src", "lead", "tk", "prof")
 # tkb を付けずにそのまま使う本編スライド（APPENDIX の出典・注記）
 TKB_EXEMPT = ("src", "refs", "split")
-REPLACEABLE = (re.compile(r"^## 今後のイベントのお知らせ$"), re.compile(r"^## 今日の続きは「Sinlab Study」で$"))
+REPLACEABLE = (re.compile(r"^## 今後のイベントのお知らせ$"),)
 
 errors: list[str] = []
 warns: list[str] = []
@@ -240,7 +240,7 @@ def check_taikenkai(slides: list[Slide], required: bool, deck_text: str = "", is
             where = f"L{s.start}" if s else "末尾"
             err(f"{where}: opening 定型 {j + 1} 枚目が templates/taikenkai-opening.md と一致しない（文言改変・合体・欠落・`---` 漏れ）")
 
-    # closing：デッキの最後に全枚・同順・同文（差し替え欄2枚は見出しの型とディレクティブだけ確認）
+    # closing：デッキの最後に全枚・同順・同文（差し替え欄は見出しの型とディレクティブだけ確認）
     base = len(slides) - len(closing)
     for j, t in enumerate(closing):
         k = base + j
