@@ -206,12 +206,13 @@ Sinlab Study を運営する<br>**シンギュラリティ・ラボ**は、<br>�
 まずは無料の**フリー会員**から参加できます
 
 <p class="fig">
-<img src="../assets/taikenkai/qr-join.png" alt="シンラボ会員募集ページQR" width="220">
-会員募集ページ<br>（フリー会員・シンラボ会員）
+<img src="../assets/taikenkai/qr-join.png" alt="シンラボ会員募集ページQR" width="200">
+会員募集ページ
+<span class="row"><img src="../assets/taikenkai/photo-online.jpeg" alt="オンライン交流会" width="220"><img src="../assets/taikenkai/photo-hanami.jpeg" alt="お花見の様子" width="220"></span>
 </p>
 
 <!--
-シンラボ本体の活動を3つだけ紹介する（詳しくは付録のスライドで、質問が出たときに見せる）。
+シンラボ本体の活動を3つだけ紹介する（詳しくは付録のスライドで、質問が出たときに見せる）。写真（オンライン交流会・お花見）で仲間がいるコミュニティであることを見せる。
 QR は会員募集ページ。フリー会員（無料）とシンラボ会員（有料）のどちらもここから申し込める。
 会員募集ページ（チャット貼り付け用）：https://sinlab.future-tech-association.org/join/
 -->
