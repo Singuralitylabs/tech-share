@@ -206,10 +206,9 @@ Sinlab Study を運営する<br>**シンギュラリティ・ラボ**は、<br>�
 まずは無料の**フリー会員**から参加できます
 
 <p class="fig">
-<img src="../assets/taikenkai/photo-online.jpeg" alt="オンライン交流会" width="220">
-<img src="../assets/taikenkai/photo-hanami.jpeg" alt="お花見の様子" width="220">
-<img src="../assets/taikenkai/qr-join.png" alt="シンラボ会員募集ページQR" width="150">
+<img src="../assets/taikenkai/qr-join.png" alt="シンラボ会員募集ページQR" width="200">
 会員募集ページ<br>（フリー会員・シンラボ会員）
+<span class="row"><img src="../assets/taikenkai/photo-online.jpeg" alt="オンライン交流会" width="220"><img src="../assets/taikenkai/photo-hanami.jpeg" alt="お花見の様子" width="220"></span>
 </p>
 
 <!--
